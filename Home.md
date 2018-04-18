@@ -35,9 +35,9 @@ cd openalpr/src
 mkdir build
 cd build
 
-# Remove files in /src/bindings/java
-
-# Copy the files in /src/bindings/java from (https://github.com/sungwook-moon/openalpr/tree/2018-3-22-ChangJNIWrapperName) to the current /src/bindings/java
+# Replace the files in /src/bindings/java
+1. Remove all files.
+2. Copy the files from (https://github.com/sungwook-moon/openalpr/tree/2018-3-22-ChangJNIWrapperName)
 This will ensure copying the files that match to Android app.
 
 # setup the compile environment
