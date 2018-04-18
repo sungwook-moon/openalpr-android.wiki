@@ -1,8 +1,19 @@
 # Installation instruction
 
-## Server
+## Server (Ubuntu 16.0.4)
 
+Install OpenJDK
+sudo apt-get install openjdk-9-jdk (or java-8-openjdk-amd64)
 
+Export Java path
+export PATH=$PATH:/usr/lib/jvm/java-9-openjdk-amd64/bin
+export JAVA_HOME=/usr/lib/jvm/java-9-openjdk-amd64
+
+Edit environment in /etc/environment and /usr/environment (one of this may not be needed).
+JAVA_HOME="/usr/lib/jvm/java-9-openjdk-amd64"
+
+Also add the following to the path in environment file in ETC:
+/usr/lib:/usr/lib/jvm/java-9-openjdk-amd64/bin
 
 ``` bash
 # Install prerequisites
