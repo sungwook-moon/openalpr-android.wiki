@@ -10,7 +10,8 @@ Export Java path
 export PATH=$PATH:/usr/lib/jvm/java-9-openjdk-amd64/bin
 export JAVA_HOME=/usr/lib/jvm/java-9-openjdk-amd64
 
-Edit environment in /etc/environment and /usr/environment (one of this may not be needed).
+Edit environment in /etc/environment and /usr/environment 
+(one of the above may not be needed).
 JAVA_HOME="/usr/lib/jvm/java-9-openjdk-amd64"
 
 Also add the following to the path in environment file in ETC:
@@ -55,8 +56,12 @@ alpr lp.jpg
 
 ### Run Sapphire kernel server for OpenAlpr
 Make sure to swap [ec2-18-188-150-201.us-east-2.compute.amazonaws.com] with the host name of the machine it is running.
-
+``` bash
+# Run OMS
 java -cp gson-2.8.2.jar:sapphire-core.jar:java.rmi.jar:apache.harmony.jar:classes.jar sapphire.oms.OMSServerImpl ec2-18-188-150-201.us-east-2.compute.amazonaws.com 22346 org.openalpr.AlprSapphireStart &
-java -Djava.rmi.server.useCodebaseOnly=false -Djava.security.policy=./client.policy -cp gson-2.8.2.jar:sapphire-core.jar:java.rmi.jar:apache.harmony.jar:classes.jar sapphire.kernel.server.KernelServerImpl ec2-18-188-150-201.us-east-2.compute.amazonaws.com 31111 ec2-18-188-150-201.us-east-2.compute.amazonaws.com 22346 SERVER&
-You can create a simple script to run above with sleep time of 10 seconds in between.
 
+# Run Sapphire kernel
+java -Djava.rmi.server.useCodebaseOnly=false -Djava.security.policy=./client.policy -cp gson-2.8.2.jar:sapphire-core.jar:java.rmi.jar:apache.harmony.jar:classes.jar sapphire.kernel.server.KernelServerImpl ec2-18-188-150-201.us-east-2.compute.amazonaws.com 31111 ec2-18-188-150-201.us-east-2.compute.amazonaws.com 22346 SERVER&
+
+# You can create a simple script to run above with sleep time of 10 seconds in between.
+```
