@@ -6,15 +6,15 @@
 ``` bash
 sudo apt-get install openjdk-9-jdk (or java-8-openjdk-amd64)
 
-Export Java path
+# Export Java path
 export PATH=$PATH:/usr/lib/jvm/java-9-openjdk-amd64/bin
 export JAVA_HOME=/usr/lib/jvm/java-9-openjdk-amd64
 
-Edit environment in /etc/environment and /usr/environment 
+# Edit environment in /etc/environment and /usr/environment 
 (one of the above may not be needed).
 JAVA_HOME="/usr/lib/jvm/java-9-openjdk-amd64"
 
-Also add the following to the path in environment file in ETC:
+# Also add the following to the path in environment file in ETC
 /usr/lib:/usr/lib/jvm/java-9-openjdk-amd64/bin
 ```
 ### Install OpenAlpr
